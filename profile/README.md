@@ -10,10 +10,10 @@ translate, publish a version and serve it from a CDN, or pull it back as Android
 ### Get the CLI
 
 ```sh
-curl -fsSL https://lexiploy.com/install.sh | sh     # macOS, Linux
-brew install lexiploy-dev/tap/lexiploy              # Homebrew
-npm install -g lexiploy                             # npm
-irm https://lexiploy.com/install.ps1 | iex           # Windows
+curl -fsSL https://lexiploy.com/install.sh | sh  # macOS, Linux
+brew install lexiploy-dev/tap/lexiploy           # Homebrew
+npm install -g lexiploy                          # npm
+irm https://lexiploy.com/install.ps1 | iex       # Windows
 ```
 
 ### Open source
